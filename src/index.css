@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700&family=Bangers&family=Patrick+Hand&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Fredoka", sans-serif;
+  --font-comic: "Bangers", cursive;
+  --font-manga: "Patrick Hand", cursive;
+  
+  --color-primary-50: #fef8f2;
+  --color-primary-100: #fceddc;
+  --color-primary-200: #f8d9b8;
+  --color-primary-300: #f2bf8a;
+  --color-primary-400: #eb9a54;
+  --color-primary-500: #C17A2F; /* Deep Orange/Brown */
+  --color-primary-600: #b56426;
+  --color-primary-700: #974d21;
+  --color-primary-800: #7b3f21;
+  --color-primary-900: #65361e;
+  --color-primary-950: #2D1B0E; /* Dark Brown */
+  
+  --color-bg-dark: #121212;
+  --color-card-dark: #1E1E1E;
+}
+
+@layer base {
+  body {
+    @apply bg-bg-dark text-gray-100 font-sans;
+  }
+}
+
+.chibi-loading {
+  @apply relative w-16 h-16 flex items-center justify-center;
+}
+
+.chibi-loading::after {
+  content: "●";
+  @apply text-primary-500 text-2xl animate-bounce;
+}
